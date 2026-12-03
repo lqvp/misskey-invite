@@ -358,12 +358,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:18.19.74":
-  version: 18.19.74
-  resolution: "@types/node@npm:18.19.74"
+"@types/node@npm:18.19.130":
+  version: 18.19.130
+  resolution: "@types/node@npm:18.19.130"
   dependencies:
     undici-types: ~5.26.4
-  checksum: 99bbddd23b8c397ec82fe89706ae52fcf0647c32f858db776f8dbd8e67d193df58b7179b6879abce73f26b607616af45f352446aee0c6b05d575fbbd528c6d6c
+  checksum: b7032363581c416e721a88cffdc2b47662337cacd20f8294f5619a1abf79615c7fef1521964c2aa9d36ed6aae733e1a03e8c704661bd5a0c2f34b390f41ea395
   languageName: node
   linkType: hard
 
@@ -2025,7 +2025,7 @@ __metadata:
     "@nzws/prettier-config": 1.0.1
     "@prisma/client": 4.13.0
     "@tsconfig/next": 1.0.5
-    "@types/node": 18.19.74
+    "@types/node": 18.19.130
     "@types/react": 18.0.31
     "@types/react-dom": 18.0.11
     "@typescript-eslint/eslint-plugin": 5.57.0
